@@ -1,0 +1,5 @@
+yfinance
+pandas
+numpy
+beautifulsoup4
+peewee
